@@ -2,13 +2,22 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Typewriter</title>
 <style>
-:root{--veil:rgba(43,42,39,.72);--bg:#2b2a27;--fg:#e8dfc4;--mut:#a89f86;--btn:#e8dfc4;--btnfg:#2b2a27}
-@media (prefers-color-scheme:light){:root{--veil:rgba(239,232,212,.75);--bg:#efe8d4;--fg:#2b2a27;--mut:#6b655a;--btn:#2b2a27;--btnfg:#efe8d4}}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:linear-gradient(var(--veil),var(--veil)),url(bg.jpg) center/cover no-repeat fixed var(--bg);color:var(--fg);font:18px/1.5 "Courier New",monospace}
-main{max-width:560px;text-align:center}h1{font-size:44px;margin:0 0 8px}p{color:var(--mut)}
-.dl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:28px 0 12px}
-a.b{background:var(--btn);color:var(--btnfg);padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold}
-small{color:var(--mut)}
+@font-face{font-family:"IM Fell English";font-style:normal;font-display:swap;src:url(fonts/fell.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-style:italic;font-display:swap;src:url(fonts/fell-italic.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English SC";font-style:normal;font-display:swap;src:url(fonts/fell-sc.woff2) format("woff2")}
+:root{--veil:rgba(43,42,39,.72);--bg:#2b2a27;--fg:#efe6cf;--mut:#d6cbaf;--acc:#c29a5b;--accfg:#1d1812;--shade:rgba(0,0,0,.65)}
+@media (prefers-color-scheme:light){:root{--veil:rgba(239,232,212,.75);--bg:#efe8d4;--fg:#2a2118;--mut:#43372a;--acc:#7a5628;--accfg:#f3ead2;--shade:rgba(0,0,0,0)}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:linear-gradient(var(--veil),var(--veil)),url(bg.jpg) center/cover no-repeat fixed var(--bg);color:var(--fg);font:21px/1.55 "IM Fell English",Georgia,"Times New Roman",serif}
+main{max-width:600px;text-align:center}
+h1{font:400 clamp(44px,9vw,68px)/1.05 "IM Fell English SC",Georgia,serif;letter-spacing:.06em;margin:0 0 6px;text-shadow:0 2px 16px var(--shade)}
+h1::after{content:"";display:block;width:70px;height:1px;background:var(--acc);margin:18px auto 0}
+p{font-style:italic;color:var(--mut);margin:18px 0 0;text-shadow:0 1px 10px var(--shade)}
+.dl{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:34px 0 16px}
+a.b{font:400 19px/1 "IM Fell English SC",Georgia,serif;letter-spacing:.1em;color:var(--fg);text-decoration:none;padding:15px 28px;border:1px solid var(--acc);background:rgba(0,0,0,.18);transition:background .2s,color .2s}
+a.b:hover,a.b:focus-visible{background:var(--acc);color:var(--accfg);outline:none}
+small{font-size:17px;color:var(--mut);text-shadow:0 1px 10px var(--shade)}
+small a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
 </style></head><body><main>
 <h1>Typewriter</h1>
 <p>A real typewriter on your desktop. Works fully offline.</p>
@@ -16,5 +25,5 @@ small{color:var(--mut)}
   <a class="b" href="https://github.com/Riad-Hachemi/typewriter/releases/latest/download/Typewriter-win.exe">Download for Windows</a>
   <a class="b" href="https://github.com/Riad-Hachemi/typewriter/releases/latest/download/Typewriter-linux.AppImage">Download for Linux</a>
 </div>
-<small>Linux also: <a style="color:inherit" href="https://github.com/Riad-Hachemi/typewriter/releases/latest/download/Typewriter-linux.deb">.deb</a> · <a style="color:inherit" href="https://github.com/Riad-Hachemi/typewriter/releases/latest/download/Typewriter-linux.pacman">.pacman (Arch)</a></small>
+<small>Linux also: <a href="https://github.com/Riad-Hachemi/typewriter/releases/latest/download/Typewriter-linux.deb">.deb</a> · <a href="https://github.com/Riad-Hachemi/typewriter/releases/latest/download/Typewriter-linux.pacman">.pacman (Arch)</a></small>
 </main></body></html>

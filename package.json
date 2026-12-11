@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "A typewriter for your desktop",
   "main": "main.js",
-  "author": "Riad-Hachemi",
+  "author": { "name": "Riad Hachemi", "email": "hac.riad@gmail.com" },
+  "homepage": "https://github.com/Riad-Hachemi/typewriter",
   "license": "MIT",
   "scripts": {
     "start": "electron .",
